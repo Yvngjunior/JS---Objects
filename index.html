@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <!--css file-->
+ <link rel="stylesheet" href="style.css">
+          <link rel="icon" href="favicon.ico" type="image/x-icon">
+<title>JavaScript Objects</title>
+</head>
+<body>
+<div class="wrapper">
+	 <p id="serv">Last updated: <span id="timestamp"></span></p> 		
+ <p id="demo">Hello World!</p>
+ 		
+</div>
+
+<!--script file-->	
+ <script src="script.js"> </script>
+<script>
+  function updateTimestamp() {
+    const now = new Date();
+    document.getElementById("timestamp").textContent = now.toLocaleTimeString();
+  }
+
+  // Update timestamp on page load
+  updateTimestamp();
+</script>
+</body>
+</html>
